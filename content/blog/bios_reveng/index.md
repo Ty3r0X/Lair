@@ -70,7 +70,3 @@ After that was done, I prepared `flashrom` once again, point of no return:
 flashrom -p ch341a_spi -w bios-modified.bin
 ```
 After opening the laptop, the error was gone and I was able to use it normally! The moral of the story is, if you get fucked by vendors, hack their hardware, it's fun and educational.
-
----
-
-*Published on: 2026-08-24*
